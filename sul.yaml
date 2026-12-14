@@ -23,51 +23,31 @@ alerts:
        During the upgrade, libraries will be open <a href="https://library-hours.stanford.edu/">regular hours</a> and eligible materials can be checked out.
        The <a href="https://searchworks.stanford.edu/">SearchWorks Catalog and Articles+</a> will be available, but requests cannot be submitted.
        My Library Account will not be available during the upgrade.
-  - from: '2025-12-19T15:00:00-08:00'
-    to: '2025-12-21T17:00:00-08:00'
-    application_name: SearchWorks
-    html: >
-      <strong>A system upgrade will occur on Saturday, December 20, 2025.</strong> During the upgrade, availability information may not be up-to-date,
-      requests cannot be submitted, and My Library Account will not be available.<br /><br />
-
-      Stanford University Libraries will be operating on <a href="https://library-hours.stanford.edu/">reduced hours</a> from Saturday, December 13, 2025 through
-      Sunday, January 4, 2026. For more information about services during this period, please visit
-      the <a href="https://library.stanford.edu/news/intersession-and-winter-closure-hours">Libraries Intersession and Winter Closure page</a>.
-  - from: '2025-12-19T15:00:00-08:00'
-    to: '2025-12-21T17:00:00-08:00'
-    application_name: MyLibrary
-    html: >
-      <strong>A system upgrade will occur on Saturday, December 20, 2025.</strong> During the upgrade, My Library Account will not be available.
-      SearchWorks will be available, but availability information may not be up-to-date. Requests cannot be submitted during the upgrade.<br /><br />
-
-      Stanford University Libraries will be operating on <a href="https://library-hours.stanford.edu/">reduced hours</a> from Saturday, December 13, 2025 through
-      Sunday, January 4, 2026. For more information about services during this period, please visit
-      the <a href="https://library.stanford.edu/news/intersession-and-winter-closure-hours">Libraries Intersession and Winter Closure page</a>.
-  - from: '2025-12-13T00:00:00-08:00'
-    to: '2026-01-05T00:00:00-08:00'
+  - from: '2026-12-13T00:00:00-08:00'
+    to: '2027-01-04T00:00:00-08:00'
     application_name: sul_bento_app
     html: >
-      Stanford University Libraries will be operating on <a href="https://library-hours.stanford.edu/">reduced hours</a> from Saturday, December 13, 2025 through
-      Sunday, January 4, 2026. For more information about services during this period, please visit
-      the <a href="https://library.stanford.edu/news/intersession-and-winter-closure-hours">Libraries Intersession and Winter Closure page</a>.
-  - from: '2025-12-13T00:00:00-08:00'
-    to: '2026-01-05T00:00:00-08:00'
+      Stanford University Libraries will be operating on <a href="https://library-hours.stanford.edu/">reduced hours</a> from Monday, December 14, 2026 through
+      Sunday, January 3, 2027. For more information about services during this period, please visit
+      the <a href="https://library.stanford.edu/news/stanford-university-libraries-intersession-and-winter-closure-hours-0">Libraries Intersession and Winter Closure page</a>.
+  - from: '2026-12-13T00:00:00-08:00'
+    to: '2027-01-04T00:00:00-08:00'
     application_name: SearchWorks
     html: >
-      Stanford University Libraries will be operating on <a href="https://library-hours.stanford.edu/">reduced hours</a> from Saturday, December 13, 2025 through
-      Sunday, January 4, 2026. For more information about services during this period, please visit
-      the <a href="https://library.stanford.edu/news/intersession-and-winter-closure-hours">Libraries Intersession and Winter Closure page</a>.
-  - from: '2025-12-13T00:00:00-08:00'
-    to: '2026-01-05T00:00:00-08:00'
+      Stanford University Libraries will be operating on <a href="https://library-hours.stanford.edu/">reduced hours</a> from Monday, December 14, 2026 through
+      Sunday, January 3, 2027. For more information about services during this period, please visit
+      the <a href="https://library.stanford.edu/news/stanford-university-libraries-intersession-and-winter-closure-hours-0">Libraries Intersession and Winter Closure page</a>.
+  - from: '2026-12-13T00:00:00-08:00'
+    to: '2027-01-04T00:00:00-08:00'
     application_name: MyLibrary
     html: >
-      Stanford University Libraries will be operating on <a href="https://library-hours.stanford.edu/">reduced hours</a> from Saturday, December 13, 2025 through
-      Sunday, January 4, 2026. For more information about services during this period, please visit
-      the <a href="https://library.stanford.edu/news/intersession-and-winter-closure-hours">Libraries Intersession and Winter Closure page</a>.
-  - from: '2025-12-13T00:00:00-08:00'
-    to: '2026-01-05T00:00:00-08:00'
+      Stanford University Libraries will be operating on <a href="https://library-hours.stanford.edu/">reduced hours</a> from Monday, December 14, 2026 through
+      Sunday, January 3, 2027. For more information about services during this period, please visit
+      the <a href="https://library.stanford.edu/news/stanford-university-libraries-intersession-and-winter-closure-hours-0">Libraries Intersession and Winter Closure page</a>.
+  - from: '2026-12-13T00:00:00-08:00'
+    to: '2027-01-04T00:00:00-08:00'
     application_name: library_hours
     html: >
-      Stanford University Libraries will be operating on reduced hours from Saturday, December 13, 2025 through
-      Sunday, January 4, 2026. For more information about services during this period, please visit
-      the <a href="https://library.stanford.edu/news/intersession-and-winter-closure-hours">Libraries Intersession and Winter Closure page</a>.
+      Stanford University Libraries will be operating on reduced hours from Monday, December 14, 2026 through
+      Sunday, January 3, 2027. For more information about services during this period, please visit
+      the <a href="https://library.stanford.edu/news/stanford-university-libraries-intersession-and-winter-closure-hours-0">Libraries Intersession and Winter Closure page</a>.
